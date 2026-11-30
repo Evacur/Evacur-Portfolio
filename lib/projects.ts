@@ -318,16 +318,16 @@ const kleio: Case = {
       lede: "La V2 d'un assistant conversationnel intégré aux sites des marques.",
       body: [
         "Kleio fournit à des sites de voyage, d'immobilier ou de e-commerce un **widget intégré à leurs pages**. Le visiteur y engage une conversation avec une IA, qui se poursuit ensuite dans l'interface de Kleio.",
-        "Je suis intervenu en freelance en 2026. Un premier designer avait fait les maquettes initiales. Ma mission était de concevoir une **V2 plus moderne et plus professionnelle**, de prendre en charge tout le design et de créer de nouvelles fonctionnalités importantes, comme la **comparaison entre plusieurs produits**.",
+        "Je suis intervenu en freelance en 2026, en charge de tout le design de la V2. J'ai notamment conçu de nouvelles fonctionnalités, comme la **comparaison entre plusieurs produits**.",
       ],
       media: [{ ...shot("kleio/ia-desktop-resultats", "Sur ordinateur : la conversation à gauche, les offres trouvées à droite"), ratio: "2880 / 1672" }],
     },
     {
-      title: "Problème et recherche",
-      lede: "Améliorer la conversion et l'engagement.",
+      title: "Objectifs et recherche",
+      lede: "Concevoir la V2 autour de la conversion et de l'engagement.",
       body: [
         "Je travaille sur l'amélioration de **la conversion et de l'engagement** dans la conversation.",
-        "Un travail sur **des personas** est en cours avec un AI researcher, à partir de l'analyse d'un grand volume de conversations. Ils sont définis par l'intention exprimée dans le premier message, par exemple chercher une information, voir rapidement des offres ou comparer.",
+        "Je m'appuie sur des **personas définis par l'intention du visiteur**, par exemple chercher une information, voir rapidement des offres ou comparer.",
         "Je mets aussi en place de la recherche, avec des **retours recueillis dans l'application** et des **tests non modérés**.",
       ],
       media: [],
@@ -351,8 +351,8 @@ const kleio: Case = {
       lede: "L'IA accélère mon travail, sans baisse de qualité.",
       body: [
         "L'IA a changé ma façon de travailler sur ce projet. Je construis des **prototypes haute fidélité avec Claude Code** et j'utilise moins Figma. Je teste ainsi une interface proche du produit réel, et non une maquette statique.",
-        "J'ai aussi branché des **serveurs MCP** sur mes outils, comme Mobbin et Jira. L'IA accède ainsi aux références d'interface et aux tickets du projet, ce qui m'évite des allers-retours et me rend plus efficace.",
-        "Je livre plus vite, **en gardant le même niveau de qualité**. J'intègre moi-même les interfaces, ce qui a aussi permis de produire les démonstrations commerciales plus vite. Les effets sur la conversion et l'engagement sont encore en cours de mesure.",
+        "J'ai aussi branché des **serveurs MCP** sur mes outils, comme Mobbin. L'IA accède ainsi aux références d'interface, ce qui m'évite des allers-retours.",
+        "Je livre plus vite, **en gardant le même niveau de qualité**. J'intègre moi-même les interfaces, ce qui a aussi permis de produire les démonstrations plus vite. Les effets sur la conversion et l'engagement sont encore en cours de mesure.",
       ],
       media: [],
     },
