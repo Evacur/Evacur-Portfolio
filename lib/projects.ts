@@ -586,10 +586,10 @@ const progemi: Case = {
 
 export const projects: Project[] = [
   {
-    slug: "ia-conversationnelle", layout: "recherche", n: "01", title: "IA conversationnelle", kind: "Pulse IA", year: "1 projet",
+    slug: "ia-conversationnelle", layout: "recherche", n: "01", title: "IA conversationnelle", kind: "Kleio · Pulse IA", year: "2 projets",
     pitch: "Assistants, chatbots et outils connectés en MCP.",
     cover: "/projects/pulse-ia/03.webp", tint: "#E4DEEA", ink: "#5B3F86",
-    cases: [pulse], // Kleio masqué temporairement : remettre [pulse, kleio]
+    cases: [pulse, kleio],
   },
   {
     slug: "produit-et-discovery", layout: "recherche", n: "02", title: "Produit et discovery", kind: "Bim ! · Livestore", year: "2 projets",
@@ -598,10 +598,10 @@ export const projects: Project[] = [
     cases: [bim, livestore],
   },
   {
-    slug: "design-system", layout: "rangs", n: "03", title: "Design system", kind: "Bim ! · Cegid", year: "2 projets",
-    pitch: "Deux design systems, pour Bim ! et Cegid.",
+    slug: "design-system", layout: "rangs", n: "03", title: "Design system", kind: "Bim ! · Cegid · Kleio", year: "3 projets",
+    pitch: "Trois design systems, pour Bim !, Cegid et Kleio.",
     cover: "/projects/bim/04.webp", tint: "#DEE5DE", ink: "#2F5D3F",
-    cases: [bimDesignSystem, cegidDesignSystem], // Kleio masqué temporairement : remettre kleioDesignSystem
+    cases: [bimDesignSystem, cegidDesignSystem, kleioDesignSystem],
   },
   {
     slug: "sites-vitrines", layout: "visuel", n: "04", title: "Sites vitrines", kind: "Gaspard Mariotte · Vers le Sud · Kleio", year: "3 projets",
@@ -622,7 +622,7 @@ export const heroShots: { src: string; slug: string; title: string }[] = [
   // Tous les écrans publiés sur le site, mélangés projet par projet. Écartés : livestore/01 et kleio/ds-figma (marques clientes visibles).
   { src: "/projects/bim/02.webp", slug: "produit-et-discovery", title: "Bim !" },
   { src: "/projects/pulse-ia/03.webp", slug: "ia-conversationnelle", title: "Pulse IA" },
-  // { src: "/projects/kleio/ia-desktop-resultats.webp", slug: "ia-conversationnelle", title: "Kleio" }, // masqué temporairement
+  { src: "/projects/kleio/ia-desktop-resultats.webp", slug: "ia-conversationnelle", title: "Kleio" },
   { src: "/projects/gaspard-mariotte/01.webp", slug: "sites-vitrines", title: "Gaspard Mariotte" },
   { src: "/projects/bim/04.webp", slug: "design-system", title: "Design system Bim !" },
   { src: "/projects/livestore/03.webp", slug: "produit-et-discovery", title: "Livestore" },
@@ -631,7 +631,7 @@ export const heroShots: { src: string; slug: string; title: string }[] = [
   { src: "/projects/vers-le-sud/01.webp", slug: "sites-vitrines", title: "Vers le Sud" },
   { src: "/projects/bim/06.webp", slug: "produit-et-discovery", title: "Bim !" },
   { src: "/projects/pulse-ia/02.webp", slug: "ia-conversationnelle", title: "Pulse IA" },
-  // { src: "/projects/kleio/ia-mobile.webp", slug: "ia-conversationnelle", title: "Kleio" }, // masqué temporairement
+  { src: "/projects/kleio/ia-mobile.webp", slug: "ia-conversationnelle", title: "Kleio" },
   { src: "/projects/gaspard-mariotte/site-02.webp", slug: "sites-vitrines", title: "Gaspard Mariotte" },
   { src: "/projects/bim/05.webp", slug: "design-system", title: "Design system Bim !" },
   { src: "/projects/livestore/02.webp", slug: "produit-et-discovery", title: "Livestore" },
@@ -639,12 +639,12 @@ export const heroShots: { src: string; slug: string; title: string }[] = [
   { src: "/projects/cegid-ds/02.webp", slug: "design-system", title: "Cegid" },
   { src: "/projects/bim/01.webp", slug: "produit-et-discovery", title: "Bim !" },
   { src: "/projects/pulse-ia/01.webp", slug: "ia-conversationnelle", title: "Pulse IA" },
-  // { src: "/projects/kleio/ia-desktop-fiche.webp", slug: "ia-conversationnelle", title: "Kleio" }, // masqué temporairement
+  { src: "/projects/kleio/ia-desktop-fiche.webp", slug: "ia-conversationnelle", title: "Kleio" },
   { src: "/projects/gaspard-mariotte/02.webp", slug: "sites-vitrines", title: "Gaspard Mariotte" },
   { src: "/projects/bim/07.webp", slug: "design-system", title: "Design system Bim !" },
   { src: "/projects/laku/03.webp", slug: "front-end", title: "Laku" },
   { src: "/projects/bim/03.webp", slug: "produit-et-discovery", title: "Bim !" },
-  // { src: "/projects/kleio/ia-desktop-recherche.webp", slug: "ia-conversationnelle", title: "Kleio" }, // masqué temporairement
+  { src: "/projects/kleio/ia-desktop-recherche.webp", slug: "ia-conversationnelle", title: "Kleio" },
   { src: "/projects/gaspard-mariotte/site-05.webp", slug: "sites-vitrines", title: "Gaspard Mariotte" },
   { src: "/projects/laku/04.webp", slug: "front-end", title: "Laku" },
   { src: "/projects/bim/08.webp", slug: "produit-et-discovery", title: "Bim !" },
